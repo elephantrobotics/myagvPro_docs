@@ -1,5 +1,9 @@
 # myAGV Pro gitbook
 
+* [Introduction](README.md)
+
+## 产品信息
+
 - [1 产品介绍](1-ProductIntroduction/1.1-ProductIntroduction.md)
 
   - [1.1 产品简介](1-ProductIntroduction/1.1-ProductIntroduction.md)
@@ -10,6 +14,8 @@
   - [2.1 基础版](2-ProductFeature/2.1-BasicEdition.md)
   - [2.2 视觉-导航版](2-ProductFeature/2.2-VisualNavigationEdition.md)
   - [2.3 机械结构参数](2-ProductFeature/2.3-StructuralDrawing.md)
+
+## 基础设施
 
 - [3 用户须知](3-UserNotes/README.md)
 
@@ -25,6 +31,8 @@
     - [4.2.2 物料清单](4-FirstInstallAndUse/4.2.2-BillOfMaterials.md)
     - [4.2.3 系统介绍](4-FirstInstallAndUse/4.2.3-SystemIntroduction.md)
     - [4.2.4 快速体验](4-FirstInstallAndUse/4.2.4-QuickExperience.md)
+
+## 功能与应用
 
 - [5 基础功能使用]()
 
@@ -59,6 +67,8 @@
   - [8.1 结构资料下载](8-FilesDownload/8.1-StructuralDataDownload.md)
   - [8.2 软件资料下载](8-FilesDownload/8.2-SoftwareDataDownload.md)
 
-- [9 关于我们](9-AboutUs/README.md)
+## 支持与服务
+
+- [9 关于我们]()
   - [9.1 大象机器人](9-AboutUs/9.1_company.md)
   - [9.2 联系我们](9-AboutUs/9.2_contact.md)

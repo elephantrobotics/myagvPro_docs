@@ -1,5 +1,9 @@
 # myAGV Pro gitbook
 
+* [Introduction](README.md)
+
+## Product Information
+
 - [1 Product Introduction](1-ProductIntroduction/1.1-ProductIntroduction.md)
 
   - [1.1 Product Introduction](1-ProductIntroduction/1.1-ProductIntroduction.md)
@@ -11,6 +15,8 @@
   - [2.1 Basic Edition](2-ProductFeature/2.1-BasicEdition.md)
   - [2.2 Visual-Navigation Edition](2-ProductFeature/2.2-VisualNavigationEdition.md)
   - [2.3 Electrical Characteristic Parameter](2-ProductFeature/2.3-StructuralDrawing.md)
+
+## Infrastructure
 
 - [3 User Notes](3-UserNotes/README.md)
 
@@ -26,6 +32,8 @@
     - [4.2.2 Bill Of Materials](4-FirstInstallAndUse/4.2.2-BillOfMaterials.md)
     - [4.2.3 System Introduction](4-FirstInstallAndUse/4.2.3-SystemIntroduction.md)
     - [4.2.4 Quick Experience](4-FirstInstallAndUse/4.2.4-QuickExperience.md)
+
+## Features and Applications
 
 - [5 Basic Application]()
 
@@ -59,7 +67,9 @@
 - [8 Download Area]()
   - [8.1 Structure Data Download](8-FilesDownload/8.1-StructuralDataDownload.md)
   - [8.2 Software Data Download](8-FilesDownload/8.2-SoftwareDataDownload.md)
-  
-- [9 About Us](9-AboutUs/README.md)
+
+## Support and Services
+
+- [9 About Us]()
   - [9.1 Elephant Robotics](9-AboutUs/9.1_company.md)
   - [9.2 Contact us](9-AboutUs/9.2_contact.md)

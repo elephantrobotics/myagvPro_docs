@@ -3,7 +3,6 @@
     "chapter-fold",
     "expandable-chapters",
     "back-to-top-button",
-    "password-z",
     "-lunr",
     "-search",
     "search-pro",
@@ -22,9 +21,9 @@
     "theme-fexa":{
       "search-placeholder":"Input Keywords to Search", 
       "logo":"/photo/logo.png",
+      "logoLink":"https://www.elephantrobotics.com/en/myagv-pro/",
+      "logoLinkTitle":"Back to the myAGV Pro product page",      
       "favicon": "./favicon.ico"
-    },
-    "password": {
     }
   }
 }

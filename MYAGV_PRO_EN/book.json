@@ -23,6 +23,11 @@
       "logo":"/photo/logo.png",
       "logoLink":"https://www.elephantrobotics.com/en/myagv-pro/",
       "logoLinkTitle":"Back to the myAGV Pro product page",      
+      "languageSwitch": {
+        "current": "en",
+        "alternateRoot": "/docs/myAGV_Pro_cn/",
+        "chapters": {}
+      },
       "favicon": "./favicon.ico"
     }
   }
